@@ -1,0 +1,94 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background: #111;
+  color: #fff;
+  text-align: center;
+}
+
+/* Hero Section */
+.hero {
+  background: url('APJ_PICTURE.jpg') no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.hero .overlay {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 30px 60px;
+  border-radius: 15px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  color: #f9ca24;
+}
+
+.hero p {
+  font-size: 1.5rem;
+  color: #ddd;
+}
+
+/* Quote Section */
+.quote {
+  background: #f9f9f9;
+  color: #222;
+  padding: 60px 20px;
+}
+
+.quote p {
+  font-size: 1.5rem;
+  font-style: italic;
+  margin-bottom: 20px;
+}
+
+.kalam-img {
+  width: 220px;
+  border-radius: 50%;
+  border: 5px solid #f9ca24;
+  margin-top: 20px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.kalam-img:hover {
+  transform: scale(1.1);
+}
+
+/* Biography Section */
+.bio {
+  padding: 60px 20px;
+  background: #222;
+}
+
+.bio h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #f9ca24;
+}
+
+.bio p {
+  max-width: 800px;
+  margin: 10px auto;
+  font-size: 1.1rem;
+  color: #ddd;
+}
+
+/* Footer */
+footer {
+  background: #111;
+  padding: 20px;
+  color: #bbb;
+  font-size: 0.9rem;
+}
